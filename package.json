@@ -7,7 +7,7 @@
     "check:ts": "npm run types:claude && tsc && oxlint --deny-warnings hooks/*.tsx tests/*.ts"
   },
   "devDependencies": {
-    "oxlint": "1.94.0",
+    "oxlint": "1.99.0",
     "typescript": "6.0.2"
   }
 }
